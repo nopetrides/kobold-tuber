@@ -88,7 +88,7 @@ ModelImporter:
   humanDescription:
     serializedVersion: 3
     human:
-    - boneName: ORG-spine.001
+    - boneName: Hips
       humanName: Hips
       limit:
         min: {x: 0, y: 0, z: 0}
@@ -96,7 +96,7 @@ ModelImporter:
         value: {x: 0, y: 0, z: 0}
         length: 0
         modified: 0
-    - boneName: ORG-thigh.L
+    - boneName: Thigh.L
       humanName: LeftUpperLeg
       limit:
         min: {x: 0, y: 0, z: 0}
@@ -104,7 +104,7 @@ ModelImporter:
         value: {x: 0, y: 0, z: 0}
         length: 0
         modified: 0
-    - boneName: ORG-thigh.R
+    - boneName: Thigh.R
       humanName: RightUpperLeg
       limit:
         min: {x: 0, y: 0, z: 0}
@@ -112,7 +112,7 @@ ModelImporter:
         value: {x: 0, y: 0, z: 0}
         length: 0
         modified: 0
-    - boneName: ORG-shin.L
+    - boneName: Shin.L
       humanName: LeftLowerLeg
       limit:
         min: {x: 0, y: 0, z: 0}
@@ -120,7 +120,7 @@ ModelImporter:
         value: {x: 0, y: 0, z: 0}
         length: 0
         modified: 0
-    - boneName: ORG-shin.R
+    - boneName: Shin.R
       humanName: RightLowerLeg
       limit:
         min: {x: 0, y: 0, z: 0}
@@ -128,7 +128,7 @@ ModelImporter:
         value: {x: 0, y: 0, z: 0}
         length: 0
         modified: 0
-    - boneName: ORG-ankle.L
+    - boneName: Foot.L
       humanName: LeftFoot
       limit:
         min: {x: 0, y: 0, z: 0}
@@ -136,7 +136,7 @@ ModelImporter:
         value: {x: 0, y: 0, z: 0}
         length: 0
         modified: 0
-    - boneName: ORG-ankle.R
+    - boneName: Foot.R
       humanName: RightFoot
       limit:
         min: {x: 0, y: 0, z: 0}
@@ -144,7 +144,7 @@ ModelImporter:
         value: {x: 0, y: 0, z: 0}
         length: 0
         modified: 0
-    - boneName: ORG-spine.002
+    - boneName: Spine
       humanName: Spine
       limit:
         min: {x: 0, y: 0, z: 0}
@@ -152,7 +152,7 @@ ModelImporter:
         value: {x: 0, y: 0, z: 0}
         length: 0
         modified: 0
-    - boneName: ORG-neck
+    - boneName: Neck
       humanName: Neck
       limit:
         min: {x: 0, y: 0, z: 0}
@@ -160,7 +160,7 @@ ModelImporter:
         value: {x: 0, y: 0, z: 0}
         length: 0
         modified: 0
-    - boneName: ORG-head
+    - boneName: Head
       humanName: Head
       limit:
         min: {x: 0, y: 0, z: 0}
@@ -168,7 +168,7 @@ ModelImporter:
         value: {x: 0, y: 0, z: 0}
         length: 0
         modified: 0
-    - boneName: ORG-shoulder.L
+    - boneName: Shoulder.L
       humanName: LeftShoulder
       limit:
         min: {x: 0, y: 0, z: 0}
@@ -176,7 +176,7 @@ ModelImporter:
         value: {x: 0, y: 0, z: 0}
         length: 0
         modified: 0
-    - boneName: ORG-shoulder.R
+    - boneName: Shoulder.R
       humanName: RightShoulder
       limit:
         min: {x: 0, y: 0, z: 0}
@@ -184,7 +184,7 @@ ModelImporter:
         value: {x: 0, y: 0, z: 0}
         length: 0
         modified: 0
-    - boneName: ORG-upper_arm.L
+    - boneName: Upper_arm.L
       humanName: LeftUpperArm
       limit:
         min: {x: 0, y: 0, z: 0}
@@ -192,7 +192,7 @@ ModelImporter:
         value: {x: 0, y: 0, z: 0}
         length: 0
         modified: 0
-    - boneName: ORG-upper_arm.R
+    - boneName: Upper_arm.R
       humanName: RightUpperArm
       limit:
         min: {x: 0, y: 0, z: 0}
@@ -200,7 +200,7 @@ ModelImporter:
         value: {x: 0, y: 0, z: 0}
         length: 0
         modified: 0
-    - boneName: ORG-forearm.L
+    - boneName: Forearm.L
       humanName: LeftLowerArm
       limit:
         min: {x: 0, y: 0, z: 0}
@@ -208,7 +208,7 @@ ModelImporter:
         value: {x: 0, y: 0, z: 0}
         length: 0
         modified: 0
-    - boneName: ORG-forearm.R
+    - boneName: Forearm.R
       humanName: RightLowerArm
       limit:
         min: {x: 0, y: 0, z: 0}
@@ -216,7 +216,7 @@ ModelImporter:
         value: {x: 0, y: 0, z: 0}
         length: 0
         modified: 0
-    - boneName: ORG-hand.L
+    - boneName: Hand.L
       humanName: LeftHand
       limit:
         min: {x: 0, y: 0, z: 0}
@@ -224,7 +224,7 @@ ModelImporter:
         value: {x: 0, y: 0, z: 0}
         length: 0
         modified: 0
-    - boneName: ORG-hand.R
+    - boneName: Hand.R
       humanName: RightHand
       limit:
         min: {x: 0, y: 0, z: 0}
@@ -232,7 +232,7 @@ ModelImporter:
         value: {x: 0, y: 0, z: 0}
         length: 0
         modified: 0
-    - boneName: ORG-toe.L
+    - boneName: Toe.L
       humanName: LeftToes
       limit:
         min: {x: 0, y: 0, z: 0}
@@ -240,7 +240,7 @@ ModelImporter:
         value: {x: 0, y: 0, z: 0}
         length: 0
         modified: 0
-    - boneName: ORG-toe.R
+    - boneName: Toe.R
       humanName: RightToes
       limit:
         min: {x: 0, y: 0, z: 0}
@@ -248,7 +248,7 @@ ModelImporter:
         value: {x: 0, y: 0, z: 0}
         length: 0
         modified: 0
-    - boneName: ORG-head_L.001
+    - boneName: Eye.L
       humanName: LeftEye
       limit:
         min: {x: 0, y: 0, z: 0}
@@ -256,7 +256,7 @@ ModelImporter:
         value: {x: 0, y: 0, z: 0}
         length: 0
         modified: 0
-    - boneName: ORG-head_R.001
+    - boneName: Eye.R
       humanName: RightEye
       limit:
         min: {x: 0, y: 0, z: 0}
@@ -264,7 +264,7 @@ ModelImporter:
         value: {x: 0, y: 0, z: 0}
         length: 0
         modified: 0
-    - boneName: ORG-spine.003
+    - boneName: Chest
       humanName: Chest
       limit:
         min: {x: 0, y: 0, z: 0}
@@ -293,298 +293,268 @@ ModelImporter:
       position: {x: -0, y: 0, z: 0}
       rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
       scale: {x: 1, y: 1, z: 1}
-    - name: ORG-spine
+    - name: root
       parentName: rig
       position: {x: -0, y: 0, z: 0}
       rotation: {x: 0.7071068, y: 0, z: 0, w: 0.7071067}
       scale: {x: 1, y: 1, z: 1}
-    - name: ORG-spine.001
-      parentName: ORG-spine
+    - name: Hips
+      parentName: root
       position: {x: 0, y: 0.48562026, z: 0}
       rotation: {x: -0.0011371785, y: 5.331279e-22, z: 9.2678e-22, w: 0.99999934}
       scale: {x: 1, y: 0.99999994, z: 1}
-    - name: ORG-spine.002
-      parentName: ORG-spine.001
+    - name: Spine
+      parentName: Hips
       position: {x: -3.470988e-29, y: 0.07384621, z: -1.1641532e-10}
       rotation: {x: -0.014773957, y: 6.246251e-22, z: -6.6413273e-22, w: 0.99989086}
       scale: {x: 1, y: 1, z: 1}
-    - name: ORG-spine.003
-      parentName: ORG-spine.002
+    - name: Chest
+      parentName: Spine
       position: {x: 1.1044053e-29, y: 0.0724639, z: -9.313226e-10}
       rotation: {x: -0.006815794, y: -1.810571e-22, z: -3.2835758e-22, w: 0.9999768}
       scale: {x: 1, y: 1, z: 0.99999994}
-    - name: ORG-spine.004
-      parentName: ORG-spine.003
+    - name: Neck
+      parentName: Chest
       position: {x: 1.3410635e-29, y: 0.050736565, z: -0.000000008381903}
-      rotation: {x: 0.09345269, y: -3.1206461e-22, z: -1.604096e-22, w: 0.99562377}
-      scale: {x: 1, y: 1.0000001, z: 1.0000001}
-    - name: ORG-spine.005
-      parentName: ORG-spine.004
-      position: {x: 8.9930143e-29, y: 0.072404176, z: 0.000000009778887}
-      rotation: {x: 0.111170396, y: -6.5510014e-23, z: -3.0633984e-23, w: 0.99380136}
+      rotation: {x: 0.17703834, y: -4.2298588e-22, z: -1.156433e-22, w: 0.984204}
       scale: {x: 1, y: 1, z: 1}
-    - name: ORG-neck
-      parentName: ORG-spine.005
-      position: {x: -7.5730647e-29, y: 0.06791418, z: -0.000000009313226}
-      rotation: {x: 0.02415993, y: -1.1694771e-22, z: 1.2950348e-22, w: 0.9997081}
-      scale: {x: 1, y: 0.99999994, z: 0.99999994}
-    - name: ORG-head
-      parentName: ORG-neck
-      position: {x: 3.1554436e-29, y: 0.08314005, z: 0.000000026077032}
-      rotation: {x: 0.18793021, y: -2.3802675e-22, z: 4.248457e-22, w: 0.9821824}
-      scale: {x: 1, y: 1, z: 1.0000001}
-    - name: ORG-snout
-      parentName: ORG-head
-      position: {x: 1.2037062e-35, y: 0.10649789, z: 0.000000044703484}
-      rotation: {x: 0.44644266, y: 2.0150573e-28, z: 6.289454e-28, w: 0.8948122}
-      scale: {x: 1, y: 0.99999994, z: 0.99999994}
-    - name: ORG-snout_end
-      parentName: ORG-snout
+    - name: Head
+      parentName: Neck
+      position: {x: 3.7865323e-29, y: 0.22189538, z: 0.000000014901161}
+      rotation: {x: 0.23792617, y: -3.4282815e-22, z: 4.92352e-22, w: 0.97128326}
+      scale: {x: 1, y: 0.9999999, z: 0.99999994}
+    - name: Snout
+      parentName: Head
+      position: {x: -2.5578757e-35, y: 0.10649789, z: -0.000000007450581}
+      rotation: {x: 0.44644263, y: 2.5795179e-28, z: 6.2899394e-28, w: 0.8948123}
+      scale: {x: 1, y: 0.99999994, z: 1}
+    - name: Snout_end
+      parentName: Snout
       position: {x: -0, y: 0.27565128, z: 0}
       rotation: {x: 0, y: -0, z: -0, w: 1}
       scale: {x: 1, y: 1, z: 1}
-    - name: ORG-head.L
-      parentName: ORG-head
-      position: {x: 1.2037062e-35, y: 0.10649789, z: 0.000000044703484}
-      rotation: {x: -0.7492521, y: 0.2977517, z: 0.12236391, w: 0.57878524}
-      scale: {x: 0.9999999, y: 0.9999998, z: 0.9999998}
-    - name: ORG-horn.L
-      parentName: ORG-head.L
-      position: {x: 0.000000027939677, y: 0.16538192, z: 0.00000003632158}
-      rotation: {x: -0.065474965, y: -0.030516298, z: -0.19533409, w: 0.9780728}
-      scale: {x: 1, y: 1, z: 1}
-    - name: ORG-horn.L_end
-      parentName: ORG-horn.L
-      position: {x: -0, y: 0.1762709, z: 0}
-      rotation: {x: 0, y: -0, z: -0, w: 1}
-      scale: {x: 1, y: 1, z: 1}
-    - name: ORG-head.R
-      parentName: ORG-head
-      position: {x: 1.2037062e-35, y: 0.10649789, z: 0.000000044703484}
-      rotation: {x: -0.7492521, y: -0.2977517, z: -0.12236391, w: 0.57878524}
-      scale: {x: 0.9999999, y: 0.9999998, z: 0.9999998}
-    - name: ORG-horn.R
-      parentName: ORG-head.R
-      position: {x: -0.000000027939677, y: 0.16538192, z: 0.00000003632158}
-      rotation: {x: -0.065474965, y: 0.030516298, z: 0.19533409, w: 0.9780728}
-      scale: {x: 1, y: 1, z: 1}
-    - name: ORG-horn.R_end
-      parentName: ORG-horn.R
-      position: {x: -0, y: 0.1762709, z: 0}
-      rotation: {x: 0, y: -0, z: -0, w: 1}
-      scale: {x: 1, y: 1, z: 1}
-    - name: ORG-head_L.001
-      parentName: ORG-head
-      position: {x: -0.086306676, y: 0.15480824, z: 0.042783067}
-      rotation: {x: -0.53384507, y: 0.76674914, z: 0.31510344, w: 0.16677828}
-      scale: {x: 1, y: 1.0000005, z: 0.99999994}
-    - name: ORG-head_L.001_end
-      parentName: ORG-head_L.001
-      position: {x: -0, y: 0.024605397, z: 0}
-      rotation: {x: 0, y: -0, z: -0, w: 1}
-      scale: {x: 1, y: 1, z: 1}
-    - name: ORG-head_R.001
-      parentName: ORG-head
-      position: {x: 0.086306676, y: 0.15480824, z: 0.042783067}
-      rotation: {x: 0.53384507, y: 0.76674914, z: 0.31510344, w: -0.16677828}
-      scale: {x: 1, y: 1.0000005, z: 0.99999994}
-    - name: ORG-head_R.001_end
-      parentName: ORG-head_R.001
-      position: {x: -0, y: 0.024605397, z: 0}
-      rotation: {x: 0, y: -0, z: -0, w: 1}
-      scale: {x: 1, y: 1, z: 1}
-    - name: ORG-jaw
-      parentName: ORG-head
-      position: {x: 1.2037062e-35, y: 0.10649789, z: 0.000000044703484}
-      rotation: {x: 0.6885408, y: 1.7392656e-28, z: 8.247932e-28, w: 0.7251977}
+    - name: Brow.L
+      parentName: Head
+      position: {x: -2.5578757e-35, y: 0.10649789, z: -0.000000007450581}
+      rotation: {x: -0.7492521, y: 0.29775167, z: 0.122363895, w: 0.57878524}
+      scale: {x: 1, y: 1, z: 0.99999994}
+    - name: Crown.L
+      parentName: Brow.L
+      position: {x: 0.000000013038516, y: 0.16538194, z: 0.000000027008355}
+      rotation: {x: -0.065474935, y: -0.030516367, z: -0.19533409, w: 0.9780728}
       scale: {x: 1, y: 1, z: 1.0000001}
-    - name: ORG-jaw_end
-      parentName: ORG-jaw
+    - name: Crown.L_end
+      parentName: Crown.L
+      position: {x: -0, y: 0.1762709, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Brow.R
+      parentName: Head
+      position: {x: -2.5578757e-35, y: 0.10649789, z: -0.000000007450581}
+      rotation: {x: -0.7492521, y: -0.29775167, z: -0.122363895, w: 0.57878524}
+      scale: {x: 1, y: 1, z: 0.99999994}
+    - name: Crown.R
+      parentName: Brow.R
+      position: {x: -0.000000013038516, y: 0.16538194, z: 0.000000027008355}
+      rotation: {x: -0.065474935, y: 0.030516367, z: 0.19533409, w: 0.9780728}
+      scale: {x: 1, y: 1, z: 1.0000001}
+    - name: Crown.R_end
+      parentName: Crown.R
+      position: {x: -0, y: 0.1762709, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Eye.L
+      parentName: Head
+      position: {x: -0.086306676, y: 0.15480824, z: 0.042783022}
+      rotation: {x: -0.5338451, y: 0.76674914, z: 0.31510338, w: 0.16677816}
+      scale: {x: 0.99999994, y: 0.9999999, z: 0.99999994}
+    - name: Eye.L_end
+      parentName: Eye.L
+      position: {x: -0, y: 0.024605397, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Eye.R
+      parentName: Head
+      position: {x: 0.086306676, y: 0.15480824, z: 0.042783022}
+      rotation: {x: 0.5338451, y: 0.76674914, z: 0.31510338, w: -0.16677816}
+      scale: {x: 0.99999994, y: 0.9999999, z: 0.99999994}
+    - name: Eye.R_end
+      parentName: Eye.R
+      position: {x: -0, y: 0.024605397, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Jaw
+      parentName: Head
+      position: {x: -2.5578757e-35, y: 0.10649789, z: -0.000000007450581}
+      rotation: {x: 0.545129, y: 7.707072e-29, z: 8.363114e-28, w: 0.8383522}
+      scale: {x: 1, y: 0.9999999, z: 1}
+    - name: Jaw_end
+      parentName: Jaw
       position: {x: -0, y: 0.27767238, z: 0}
       rotation: {x: 0, y: -0, z: -0, w: 1}
       scale: {x: 1, y: 1, z: 1}
-    - name: ORG-shoulder.L
-      parentName: ORG-spine.003
+    - name: Shoulder.L
+      parentName: Chest
       position: {x: 5.5220263e-30, y: 0.050736684, z: -0.0000000018626451}
       rotation: {x: 0.7635603, y: -0.631208, z: -0.123731524, w: -0.056944538}
       scale: {x: 1, y: 1, z: 1}
-    - name: ORG-upper_arm.L
-      parentName: ORG-shoulder.L
+    - name: Upper_arm.L
+      parentName: Shoulder.L
       position: {x: 0.000000040163286, y: 0.12282813, z: -0.000000020023435}
       rotation: {x: 0.023872638, y: 0.10018976, z: 0.064969964, w: 0.9925578}
       scale: {x: 0.99999994, y: 0.9999999, z: 1}
-    - name: ORG-forearm.L
-      parentName: ORG-upper_arm.L
+    - name: Forearm.L
+      parentName: Upper_arm.L
       position: {x: -0.000000030791853, y: 0.12282814, z: 0.00000002165325}
       rotation: {x: 0.017358864, y: 0.16395898, z: -0.004132958, w: 0.9863058}
       scale: {x: 1, y: 1, z: 0.99999994}
-    - name: ORG-hand.L
-      parentName: ORG-forearm.L
+    - name: Hand.L
+      parentName: Forearm.L
       position: {x: 0.000000048428774, y: 0.1050241, z: 0.000000029802322}
       rotation: {x: 0.041661195, y: 0.15113415, z: -0.039398793, w: 0.98684883}
       scale: {x: 1, y: 0.99999994, z: 1}
-    - name: ORG-hand.L_end
-      parentName: ORG-hand.L
+    - name: Hand.L_end
+      parentName: Hand.L
       position: {x: -0, y: 0.0883119, z: 0}
       rotation: {x: 0, y: -0, z: -0, w: 1}
       scale: {x: 1, y: 1, z: 1}
-    - name: ORG-shoulder.R
-      parentName: ORG-spine.003
+    - name: Shoulder.R
+      parentName: Chest
       position: {x: 5.5220263e-30, y: 0.050736684, z: -0.0000000018626451}
       rotation: {x: 0.7635603, y: 0.631208, z: 0.123731524, w: -0.056944538}
       scale: {x: 1, y: 1, z: 1}
-    - name: ORG-upper_arm.R
-      parentName: ORG-shoulder.R
+    - name: Upper_arm.R
+      parentName: Shoulder.R
       position: {x: -0.000000040163286, y: 0.12282813, z: -0.000000020023435}
       rotation: {x: 0.023872638, y: -0.10018976, z: -0.064969964, w: 0.9925578}
       scale: {x: 0.99999994, y: 0.9999999, z: 1}
-    - name: ORG-forearm.R
-      parentName: ORG-upper_arm.R
+    - name: Forearm.R
+      parentName: Upper_arm.R
       position: {x: 0.000000030791853, y: 0.12282814, z: 0.00000002165325}
       rotation: {x: 0.017358951, y: -0.16395868, z: 0.0041334573, w: 0.98630583}
       scale: {x: 1, y: 1, z: 0.9999999}
-    - name: ORG-hand.R
-      parentName: ORG-forearm.R
+    - name: Hand.R
+      parentName: Forearm.R
       position: {x: -0.000000026077032, y: 0.105024144, z: 0.000000020489097}
       rotation: {x: 0.041661184, y: -0.15113431, z: 0.03939882, w: 0.9868488}
       scale: {x: 0.99999994, y: 1, z: 1}
-    - name: ORG-hand.R_end
-      parentName: ORG-hand.R
+    - name: Hand.R_end
+      parentName: Hand.R
       position: {x: -0, y: 0.0883119, z: 0}
       rotation: {x: 0, y: -0, z: -0, w: 1}
       scale: {x: 1, y: 1, z: 1}
-    - name: ORG-breast.L
-      parentName: ORG-spine.003
+    - name: Breast.L
+      parentName: Chest
       position: {x: -2.2088105e-29, y: 0.050736684, z: -9.313226e-10}
       rotation: {x: -0.20628633, y: 0.67435515, z: 0.7057243, w: 0.068149395}
       scale: {x: 1, y: 1.0000001, z: 1.0000001}
-    - name: ORG-breast.L_end
-      parentName: ORG-breast.L
+    - name: Breast.L_end
+      parentName: Breast.L
       position: {x: -0, y: 0.1325446, z: 0}
       rotation: {x: 0, y: -0, z: -0, w: 1}
       scale: {x: 1, y: 1, z: 1}
-    - name: ORG-breast.R
-      parentName: ORG-spine.003
+    - name: Breast.R
+      parentName: Chest
       position: {x: -2.2088105e-29, y: 0.050736684, z: -9.313226e-10}
       rotation: {x: 0.20628633, y: 0.67435515, z: 0.7057243, w: -0.068149395}
       scale: {x: 1, y: 1.0000001, z: 1.0000001}
-    - name: ORG-breast.R_end
-      parentName: ORG-breast.R
+    - name: Breast.R_end
+      parentName: Breast.R
       position: {x: -0, y: 0.1325446, z: 0}
       rotation: {x: 0, y: -0, z: -0, w: 1}
       scale: {x: 1, y: 1, z: 1}
-    - name: ORG-pelvis.L
-      parentName: ORG-spine.001
+    - name: Pelvis.L
+      parentName: Hips
       position: {x: -3.479616e-29, y: 0.07384621, z: -2.910383e-11}
       rotation: {x: 0.67309576, y: -0.49233344, z: -0.49345458, w: 0.24708799}
       scale: {x: 0.99999994, y: 0.99999994, z: 1}
-    - name: ORG-pelvis.L_end
-      parentName: ORG-pelvis.L
+    - name: Pelvis.L_end
+      parentName: Pelvis.L
       position: {x: -0, y: 0.11770118, z: 0}
       rotation: {x: 0, y: -0, z: -0, w: 1}
       scale: {x: 1, y: 1, z: 1}
-    - name: ORG-pelvis.R
-      parentName: ORG-spine.001
+    - name: Pelvis.R
+      parentName: Hips
       position: {x: -3.479616e-29, y: 0.07384621, z: -2.910383e-11}
       rotation: {x: 0.67309576, y: 0.49233344, z: 0.49345458, w: 0.24708799}
       scale: {x: 0.99999994, y: 0.99999994, z: 1}
-    - name: ORG-pelvis.R_end
-      parentName: ORG-pelvis.R
+    - name: Pelvis.R_end
+      parentName: Pelvis.R
       position: {x: -0, y: 0.11770118, z: 0}
       rotation: {x: 0, y: -0, z: -0, w: 1}
       scale: {x: 1, y: 1, z: 1}
-    - name: ORG-thigh.L
-      parentName: ORG-spine.001
+    - name: Thigh.L
+      parentName: Hips
       position: {x: -3.479616e-29, y: 0.07384621, z: -2.910383e-11}
       rotation: {x: 0.97883123, y: -0.12320223, z: -0.1517375, w: 0.06071582}
       scale: {x: 0.9999993, y: 0.9999996, z: 0.9999994}
-    - name: ORG-shin.L
-      parentName: ORG-thigh.L
+    - name: Shin.L
+      parentName: Thigh.L
       position: {x: 0.0000000055879354, y: 0.26930508, z: -0.000000011175871}
       rotation: {x: 0.2694956, y: 0.14072087, z: -0.18732037, w: 0.93406683}
       scale: {x: 0.99999994, y: 0.99999994, z: 1}
-    - name: ORG-ankle.L
-      parentName: ORG-shin.L
+    - name: Foot.L
+      parentName: Shin.L
       position: {x: 0.000000003958121, y: 0.2062496, z: 4.656613e-10}
       rotation: {x: -0.57642114, y: 0.041655183, z: -0.0027518943, w: 0.81608576}
       scale: {x: 1, y: 1, z: 1}
-    - name: ORG-toe.L
-      parentName: ORG-ankle.L
+    - name: Toe.L
+      parentName: Foot.L
       position: {x: -0.000000011001248, y: 0.1387133, z: 0.0000000060535967}
       rotation: {x: -0.04125242, y: 0.9224023, z: -0.38363066, w: 0.017314391}
       scale: {x: 1, y: 0.9999998, z: 1.0000001}
-    - name: ORG-toe.L_end
-      parentName: ORG-toe.L
+    - name: Toe.L_end
+      parentName: Toe.L
       position: {x: -0, y: 0.071556725, z: 0}
       rotation: {x: 0, y: -0, z: -0, w: 1}
       scale: {x: 1, y: 1, z: 1}
-    - name: ORG-heel.L
-      parentName: ORG-ankle.L
-      position: {x: -0.007627323, y: 0.13811396, z: 0.0075675678}
-      rotation: {x: -0.65288895, y: 0.6528891, z: -0.29478282, w: -0.24612008}
-      scale: {x: 0.99999994, y: 0.9999999, z: 1.0000001}
-    - name: ORG-heel.L_end
-      parentName: ORG-heel.L
-      position: {x: -0, y: 0.03353117, z: 0}
-      rotation: {x: 0, y: -0, z: -0, w: 1}
-      scale: {x: 1, y: 1, z: 1}
-    - name: ORG-thigh.R
-      parentName: ORG-spine.001
+    - name: Thigh.R
+      parentName: Hips
       position: {x: -3.479616e-29, y: 0.07384621, z: -2.910383e-11}
       rotation: {x: 0.9788313, y: 0.12320214, z: 0.15173742, w: 0.060715917}
       scale: {x: 1, y: 0.99999994, z: 1}
-    - name: ORG-shin.R
-      parentName: ORG-thigh.R
+    - name: Shin.R
+      parentName: Thigh.R
       position: {x: -0, y: 0.26930502, z: 0.000000011175871}
       rotation: {x: 0.26949584, y: -0.14072064, z: 0.18731983, w: 0.93406695}
       scale: {x: 0.99999994, y: 1, z: 0.9999999}
-    - name: ORG-ankle.R
-      parentName: ORG-shin.R
+    - name: Foot.R
+      parentName: Shin.R
       position: {x: -0.00000002514571, y: 0.20624977, z: 0.0000000023283064}
       rotation: {x: -0.5764222, y: -0.041655425, z: 0.0027522289, w: 0.816085}
       scale: {x: 0.99999994, y: 0.99999994, z: 0.9999999}
-    - name: ORG-toe.R
-      parentName: ORG-ankle.R
+    - name: Toe.R
+      parentName: Foot.R
       position: {x: -0.0000000038417056, y: 0.1387132, z: 0.0000000027939677}
       rotation: {x: 0.041251883, y: 0.92240244, z: -0.38363034, w: -0.017314874}
       scale: {x: 0.99999994, y: 0.9999999, z: 1}
-    - name: ORG-toe.R_end
-      parentName: ORG-toe.R
+    - name: Toe.R_end
+      parentName: Toe.R
       position: {x: -0, y: 0.07155684, z: 0}
       rotation: {x: 0, y: -0, z: -0, w: 1}
       scale: {x: 1, y: 1, z: 1}
-    - name: ORG-heel.R
-      parentName: ORG-ankle.R
-      position: {x: 0.007627304, y: 0.13811384, z: 0.007567607}
-      rotation: {x: 0.6528892, y: 0.65288943, z: -0.29478177, w: 0.24611972}
-      scale: {x: 1.0000001, y: 1.0000002, z: 0.99999994}
-    - name: ORG-heel.R_end
-      parentName: ORG-heel.R
-      position: {x: -0, y: 0.03353117, z: 0}
-      rotation: {x: 0, y: -0, z: -0, w: 1}
-      scale: {x: 1, y: 1, z: 1}
-    - name: ORG-tail
-      parentName: ORG-spine.001
+    - name: Tail.01
+      parentName: Hips
       position: {x: -3.479616e-29, y: 0.07384621, z: -2.910383e-11}
       rotation: {x: 0.9401093, y: 0.03973445, z: -0.1522954, w: -0.3023604}
       scale: {x: 0.99999994, y: 0.99999994, z: 1}
-    - name: ORG-tail.02
-      parentName: ORG-tail
+    - name: Tail.02
+      parentName: Tail.01
       position: {x: 0.000000007683411, y: 0.20908502, z: -0.000000043888576}
       rotation: {x: 0.2126028, y: -0.16244906, z: -0.109740645, w: 0.9572708}
       scale: {x: 1, y: 0.99999994, z: 1}
-    - name: ORG-tail.03
-      parentName: ORG-tail.02
+    - name: Tail.03
+      parentName: Tail.02
       position: {x: -0.000000017229468, y: 0.2572639, z: -0.0000000013969839}
       rotation: {x: 0.072508305, y: -0.19471435, z: -0.12421578, w: 0.97025734}
       scale: {x: 0.99999994, y: 0.99999994, z: 1}
-    - name: ORG-tail.04
-      parentName: ORG-tail.03
+    - name: Tail.04
+      parentName: Tail.03
       position: {x: -0.0000000059171743, y: 0.21711375, z: 0.000000016582145}
       rotation: {x: 0.06268349, y: -0.2543872, z: -0.15800126, w: 0.95204705}
       scale: {x: 1, y: 1, z: 1}
-    - name: ORG-tail.04_end
-      parentName: ORG-tail.04
+    - name: Tail.04_end
+      parentName: Tail.04
       position: {x: -0, y: 0.21292056, z: 0}
       rotation: {x: 0, y: -0, z: -0, w: 1}
       scale: {x: 1, y: 1, z: 1}

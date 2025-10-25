@@ -14,11 +14,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: VRM::VRM.VRMMetaObject
   ExporterVersion: UniVRM-0.130.1
   Title: Red_KTuber
-  Version: 1.3
+  Version: 1.5
   Author: P3TGames
   ContactInformation: 
   Reference: 
-  Thumbnail: {fileID: 2800000, guid: 3dc2bbe9e059e1842bbec2e21525aeb8, type: 3}
+  Thumbnail: {fileID: 2800000, guid: 0c6f461bbbae4264b8bd4a9bd9368ad6, type: 3}
   AllowedUser: 0
   ViolentUssage: 0
   SexualUssage: 0

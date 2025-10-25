@@ -16,7 +16,7 @@ MonoBehaviour:
   Preset: 8
   Values:
   - RelativePath: EyesMesh
-    Index: 1
+    Index: 12
     Weight: 100
   MaterialValues: []
   IsBinary: 0
